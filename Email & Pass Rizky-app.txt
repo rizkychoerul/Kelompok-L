@@ -1,7 +1,0 @@
-Email 1
-- Email : Admin@gmail.com
-- Pass : admin1234
-
-Email 2
-- Email : rcf2512@gmail.com
-- Pass : rizky2512
