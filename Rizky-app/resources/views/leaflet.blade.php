@@ -1,6 +1,6 @@
 <x-app-layout>
     <x-slot name="header">
-        <h2 class="font-semibold text-xl text-white leading-tight">
+        <h2 class="flex gap-x-8 justify-between font-semibold text-xl text-white leading-tight">
             {{ __('Leaflet') }}
         </h2>
     </x-slot>
